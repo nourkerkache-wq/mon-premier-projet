@@ -4,3 +4,4 @@
 
 Nouvelle fonctionnalité
 test stash
+rebase test
