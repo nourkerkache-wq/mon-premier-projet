@@ -5,3 +5,4 @@
 Nouvelle fonctionnalité
 test stash
 rebase test
+test push
